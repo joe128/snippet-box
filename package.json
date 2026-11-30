@@ -33,7 +33,7 @@
     "umzug": "^3.8.3",
     "zod": "^4.6.7"
   },
-  "packageManager": "pnpm@12.21.0",
+  "packageManager": "pnpm@12.23.0",
   "author": "joe128 (fork of pawelmalak/snippet-box)",
   "repository": {
     "type": "git",
