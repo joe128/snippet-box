@@ -1,3 +1,10 @@
+## [2.0.4](https://github.com/joe128/snippet-box/compare/2.0.3...2.0.4) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** override tar to v8 (sqlite3) ([db153c6](https://github.com/joe128/snippet-box/commit/db153c68112e0c18ef5b12dd0ddbc668a0370190))
+
 ## [2.0.3](https://github.com/joe128/snippet-box/compare/2.0.2...2.0.3) (2026-11-20)
 
 
