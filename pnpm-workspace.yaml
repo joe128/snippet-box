@@ -9,6 +9,10 @@ allowBuilds:
 overrides:
   # GHSA-w5hq-g745-h8pq (pulled in by sequelize)
   uuid: ^14.0.0
+  # node-tar < 8 (20 advisories). Only used by sqlite3 deps/extract.js to unpack
+  # its bundled SQLite source when compiling from source - never at runtime.
+  # Drop once sqlite3 depends on tar >= 8 itself.
+  tar: ^8.0.2
 
 auditConfig:
   ignoreGhsas:
