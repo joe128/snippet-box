@@ -1,3 +1,10 @@
+## [2.0.5](https://github.com/joe128/snippet-box/compare/2.0.4...2.0.5) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update runtime dependencies (non-major) ([#18](https://github.com/joe128/snippet-box/issues/18)) ([f3c179b](https://github.com/joe128/snippet-box/commit/f3c179b8823b2cfe4fc16bda5e6120190b75c1d5))
+
 ## [2.0.4](https://github.com/joe128/snippet-box/compare/2.0.3...2.0.4) (2026-12-14)
 
 
