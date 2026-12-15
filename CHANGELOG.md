@@ -1,3 +1,10 @@
+## [2.0.6](https://github.com/joe128/snippet-box/compare/2.0.5...2.0.6) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** update dependency helmet to v9 ([#19](https://github.com/joe128/snippet-box/issues/19)) ([124c20c](https://github.com/joe128/snippet-box/commit/124c20cf4f7c5058bd0ecc41ae0846c939d2adf6))
+
 ## [2.0.5](https://github.com/joe128/snippet-box/compare/2.0.4...2.0.5) (2026-12-14)
 
 
