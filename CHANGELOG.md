@@ -1,3 +1,9 @@
+## <small>2.0.7 (2026-12-20)</small>
+
+* chore(deps): update dev dependencies (non-major) (#16) ([d368304](https://github.com/joe128/snippet-box/commit/d368304)), closes [#16](https://github.com/joe128/snippet-box/issues/16)
+
+
+
 ## [2.0.6](https://github.com/joe128/snippet-box/compare/2.0.5...2.0.6) (2026-12-15)
 
 
