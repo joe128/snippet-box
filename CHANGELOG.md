@@ -1,3 +1,10 @@
+## [2.0.8](https://github.com/joe128/snippet-box/compare/2.0.7...2.0.8) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** update runtime dependencies (non-major) ([#23](https://github.com/joe128/snippet-box/issues/23)) ([0f04a16](https://github.com/joe128/snippet-box/commit/0f04a16b90f7f1adba80b8652f57d0286fea8032))
+
 ## <small>2.0.7 (2026-12-20)</small>
 
 * chore(deps): update dev dependencies (non-major) (#16) ([d368304](https://github.com/joe128/snippet-box/commit/d368304)), closes [#16](https://github.com/joe128/snippet-box/issues/16)
